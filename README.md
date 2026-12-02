@@ -68,7 +68,7 @@
 
 ## 📫 Connect With Me
 
-📧 **Email:** akatiyar286@gmail.com
+📧 **Email:** arpit.fpga@gmail.com
 
 🔗 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/arpit-k-4917bb213/)
 
